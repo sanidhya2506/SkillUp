@@ -213,3 +213,4 @@
 | Day 201| 2026-11-29|Verifying an Alien dict| Neetcode     | [Problem](https://neetcode.io/problems/verifying-an-alien-dictionary/question) | ✅ |
 | Day 202| 2026-11-30|Town Judge| Neetcode     | [Problem](https://neetcode.io/problems/find-the-town-judge/question) | ✅ |
 | Day 203| 2026-12-1|Open the Lock| Neetcode     | [Problem](https://neetcode.io/problems/open-the-lock/question) | ✅ |
+| Day 204| 2026-12-2|Course Scheduler| Neetcode     | [Problem](https://neetcode.io/problems/course-schedule-iv/question) | ✅ |
