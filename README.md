@@ -214,3 +214,30 @@
 | Day 202| 2026-11-30|Town Judge| Neetcode     | [Problem](https://neetcode.io/problems/find-the-town-judge/question) | ✅ |
 | Day 203| 2026-12-1|Open the Lock| Neetcode     | [Problem](https://neetcode.io/problems/open-the-lock/question) | ✅ |
 | Day 204| 2026-12-2|Course Scheduler| Neetcode     | [Problem](https://neetcode.io/problems/course-schedule-iv/question) | ✅ |
+| Day 205| 2026-12-3|Account Merge| Neetcode     | [Problem](https://neetcode.io/problems/accounts-merge/question) | ✅ |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
