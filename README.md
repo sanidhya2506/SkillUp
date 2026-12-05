@@ -216,7 +216,7 @@
 | Day 204| 2026-12-2|Course Scheduler| Neetcode     | [Problem](https://neetcode.io/problems/course-schedule-iv/question) | ✅ |
 | Day 205| 2026-12-3|Account Merge| Neetcode     | [Problem](https://neetcode.io/problems/accounts-merge/question) | ✅ |
 | Day 206| 2026-12-4|Evaluate Division| Neetcode     | [Problem](https://neetcode.io/problems/evaluate-division/question) | ✅ |
-
+| Day 207| 2026-12-5|Min Height Tree| Neetcode     | [Problem](https://neetcode.io/problems/minimum-height-trees/question) | ✅ |
 
 
 
