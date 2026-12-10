@@ -221,7 +221,7 @@
 | Day 209| 2026-12-7|Find Critical MST| Neetcode     | [Problem](https://neetcode.io/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/question) | ✅ |
 | Day 210| 2026-12-8|Build matrix| Neetcode     | [Problem](https://neetcode.io/problems/build-a-matrix-with-conditions/question) | ✅ |
 | Day 211| 2026-12-9|Greatest Traversal| Neetcode     | [Problem](https://neetcode.io/problems/greatest-common-divisor-traversal/question) | ✅ |
-
+| Day 212| 2026-12-10|Nth Tribonacci No| Neetcode     | [Problem](https://neetcode.io/problems/n-th-tribonacci-number/question) | ✅ |
 
 
 
