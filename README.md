@@ -224,7 +224,7 @@
 | Day 212| 2026-12-10|Nth Tribonacci No| Neetcode     | [Problem](https://neetcode.io/problems/n-th-tribonacci-number/question) | ✅ |
 | Day 213| 2026-12-11|Combo IV Sum| Neetcode     | [Problem](https://neetcode.io/problems/combination-sum-iv/question) | ✅ |
 | Day 214| 2026-12-12|Perfect Square| Neetcode     | [Problem](https://neetcode.io/problems/perfect-squares/question) | ✅ |
-
+| Day 215| 2026-12-13|Integer Break| Neetcode     | [Problem](https://neetcode.io/problems/integer-break/question) | ✅ |
 
 
 
