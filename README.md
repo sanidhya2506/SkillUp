@@ -232,7 +232,7 @@
 | Day 220| 2026-12-18|Min Path Sum| Neetcode     | [Problem](https://neetcode.io/problems/minimum-path-sum/question) | ✅ |
 | Day 221| 2026-12-19|Last Stone Weight| Neetcode     | [Problem](https://neetcode.io/problems/last-stone-weight-ii/question) | ✅ |
 | Day 222| 2026-12-20|Stone Game II| Neetcode     | [Problem](https://neetcode.io/problems/stone-game-ii/question) | ✅ |
-| Day 223| 2026-12-21|Lemonade Change| Neetcode     | [Problem](https://neetcode.io/problems/lemonade-change/question) | ✅ |
+| Day 223| 2026-12-21|Maximum Sum Circular Subarray| Neetcode     | [Problem](https://neetcode.io/problems/maximum-sum-circular-subarray/question) | ✅ |
 
 
 
