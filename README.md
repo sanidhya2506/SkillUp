@@ -233,6 +233,8 @@
 | Day 221| 2026-12-19|Last Stone Weight| Neetcode     | [Problem](https://neetcode.io/problems/last-stone-weight-ii/question) | ✅ |
 | Day 222| 2026-12-20|Stone Game II| Neetcode     | [Problem](https://neetcode.io/problems/stone-game-ii/question) | ✅ |
 | Day 223| 2026-12-21|Maximum Sum Circular Subarray| Neetcode     | [Problem](https://neetcode.io/problems/maximum-sum-circular-subarray/question) | ✅ |
+| Day 224| 2026-12-23|Longest Turbulence| Neetcode     | [Problem](https://neetcode.io/problems/longest-turbulent-subarray/question) | ✅ |
+
 
 
 
