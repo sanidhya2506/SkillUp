@@ -235,7 +235,7 @@
 | Day 223| 2026-12-21|Maximum Sum Circular Subarray| Neetcode     | [Problem](https://neetcode.io/problems/maximum-sum-circular-subarray/question) | ✅ |
 | Day 224| 2026-12-23|Longest Turbulence| Neetcode     | [Problem](https://neetcode.io/problems/longest-turbulent-subarray/question) | ✅ |
 | Day 225| 2026-12-24|Jump Game VII| Neetcode     | [Problem](https://neetcode.io/problems/jump-game-vii/question) | ✅ |
-
+| Day 226| 2026-12-25|Meeting Rooms| Neetcode     | [Problem](https://neetcode.io/problems/meeting-rooms-iii/question) | ✅ |
 
 
 
