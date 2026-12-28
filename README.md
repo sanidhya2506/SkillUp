@@ -238,7 +238,7 @@
 | Day 226| 2026-12-25|Meeting Rooms| Neetcode     | [Problem](https://neetcode.io/problems/meeting-rooms-iii/question) | ✅ |
 | Day 227| 2026-12-26|Dota2 Senate| Neetcode     | [Problem](https://neetcode.io/problems/dota2-senate/question) | ✅ |
 | Day 228| 2026-12-27|Candy| Neetcode     | [Problem](https://neetcode.io/problems/candy/question) | ✅ |
-
+| Day 229| 2026-12-28|Add Bimary| Neetcode     | [Problem](https://neetcode.io/problems/add-binary/question) | ✅ |
 
 
 
