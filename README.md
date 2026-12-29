@@ -239,7 +239,7 @@
 | Day 227| 2026-12-26|Dota2 Senate| Neetcode     | [Problem](https://neetcode.io/problems/dota2-senate/question) | ✅ |
 | Day 228| 2026-12-27|Candy| Neetcode     | [Problem](https://neetcode.io/problems/candy/question) | ✅ |
 | Day 229| 2026-12-28|Add Bimary| Neetcode     | [Problem](https://neetcode.io/problems/add-binary/question) | ✅ |
-
+| Day 230| 2026-12-29|Bitwise Operator| Neetcode     | [Problem](https://neetcode.io/problems/bitwise-and-of-numbers-range/question) | ✅ |
 
 
 
