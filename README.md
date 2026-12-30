@@ -240,7 +240,7 @@
 | Day 228| 2026-12-27|Candy| Neetcode     | [Problem](https://neetcode.io/problems/candy/question) | ✅ |
 | Day 229| 2026-12-28|Add Bimary| Neetcode     | [Problem](https://neetcode.io/problems/add-binary/question) | ✅ |
 | Day 230| 2026-12-29|Bitwise Operator| Neetcode     | [Problem](https://neetcode.io/problems/bitwise-and-of-numbers-range/question) | ✅ |
-
+| Day 231| 2026-12-30|Min Array End| Neetcode     | [Problem](https://neetcode.io/problems/minimum-array-end/question) | ✅ |
 
 
 
