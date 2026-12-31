@@ -241,7 +241,7 @@
 | Day 229| 2026-12-28|Add Bimary| Neetcode     | [Problem](https://neetcode.io/problems/add-binary/question) | ✅ |
 | Day 230| 2026-12-29|Bitwise Operator| Neetcode     | [Problem](https://neetcode.io/problems/bitwise-and-of-numbers-range/question) | ✅ |
 | Day 231| 2026-12-30|Min Array End| Neetcode     | [Problem](https://neetcode.io/problems/minimum-array-end/question) | ✅ |
-
+| Day 232| 2026-12-31|Excel Sheet Column Title| Neetcode     | [Problem](https://neetcode.io/problems/excel-sheet-column-title/question) | ✅ |
 
 
 
