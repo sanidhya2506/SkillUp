@@ -242,7 +242,7 @@
 | Day 230| 2026-12-29|Bitwise Operator| Neetcode     | [Problem](https://neetcode.io/problems/bitwise-and-of-numbers-range/question) | ✅ |
 | Day 231| 2026-12-30|Min Array End| Neetcode     | [Problem](https://neetcode.io/problems/minimum-array-end/question) | ✅ |
 | Day 232| 2026-12-31|Excel Sheet Column Title| Neetcode     | [Problem](https://neetcode.io/problems/excel-sheet-column-title/question) | ✅ |
-
+| Day 233| 2027-1-1|2Sum| Neetcode     | [Problem](https://neetcode.io/problems/two-integer-sum/question) | ✅ |
 
 
 
