@@ -243,7 +243,7 @@
 | Day 231| 2026-12-30|Min Array End| Neetcode     | [Problem](https://neetcode.io/problems/minimum-array-end/question) | ✅ |
 | Day 232| 2026-12-31|Excel Sheet Column Title| Neetcode     | [Problem](https://neetcode.io/problems/excel-sheet-column-title/question) | ✅ |
 | Day 233| 2027-1-1|2Sum| Neetcode     | [Problem](https://neetcode.io/problems/two-integer-sum/question) | ✅ |
-
+| Day 234| 2027-1-2|Roman to Int| Neetcode     | [Problem](https://neetcode.io/problems/roman-to-integer/question) | ✅ |
 
 
 
